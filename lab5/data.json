@@ -1,0 +1,44 @@
+{
+  "/albums": {
+    "get": {
+      "data": [
+        {
+          "title": "6 Kiss (микстейп)",
+          "artist": "Lil B",
+          "year": 2009
+        },
+        {
+          "title": "Instrumentals (инструментальный микстейп)",
+          "artist": "Clams Casino",
+          "year": 2011
+        },
+        {
+          "title": "808s & Dark Grapes II (микстейп)",
+          "artist": "Main Attrakionz",
+          "year": 2011
+        },
+        {
+          "title": "LIVE.LOVE.A$AP (микстейп)",
+          "artist": "A$AP Rocky",
+          "year": 2011
+        },
+        {
+          "title": "Unknown Death 2002 (микстейп)",
+          "artist": "Yung Lean",
+          "year": 2013
+        },
+        {
+          "title": "Unknown Memory (студийный альбом)",
+          "artist": "Yung Lean",
+          "year": 2014
+        }
+      ]
+    }
+  },
+  "/feedback": {
+    "post": {
+      "status": "ok",
+      "message": "Отзыв успешно отправлен!"
+    }
+  }
+}
